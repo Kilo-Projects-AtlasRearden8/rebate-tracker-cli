@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "product": "Upcoming Rebate",
+    "rebate_amount": 10.0,
+    "purchase_date": "2026-11-20",
+    "submission_deadline": "2026-12-15",
+    "status": "pending",
+    "submitted_date": null,
+    "payout_date": null
+  },
+  {
+    "id": 2,
+    "product": "Past Rebate",
+    "rebate_amount": 10.0,
+    "purchase_date": "2026-01-01",
+    "submission_deadline": "2025-01-01",
+    "status": "pending",
+    "submitted_date": null,
+    "payout_date": null
+  }
+]
