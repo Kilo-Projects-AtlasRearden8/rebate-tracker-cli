@@ -1,7 +1,11 @@
 # Ignore Python cache and generated data
-__pycache__/
 *.pyc
 *.pyo
-.pytest_cache/
-data/rebates.json
 .env
+.env.*
+.envnode_modules/
+.pytest_cache/
+.venv/
+__pycache__/
+data/rebates.json
+dist/*.tmp
