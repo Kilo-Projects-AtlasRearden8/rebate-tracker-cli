@@ -1,5 +1,6 @@
 """Tests for rebate date logic and core functionality."""
 
+import os
 from datetime import date
 
 from rebate_tracker.rebate import (
@@ -10,15 +11,14 @@ from rebate_tracker.rebate import (
     remove_rebate,
     get_upcoming,
     Rebate,
+    DATA_FILE,
 )
 
 
 def reset_state():
     """Remove the data file to reset state between tests."""
-    import os
-    data_path = "/workspace/kilo-lab/rebate-tracker-cli/data/rebates.json"
-    if os.path.exists(data_path):
-        os.remove(data_path)
+    if os.path.exists(DATA_FILE):
+        os.remove(DATA_FILE)
 
 
 def test_add_rebate_creates_object():

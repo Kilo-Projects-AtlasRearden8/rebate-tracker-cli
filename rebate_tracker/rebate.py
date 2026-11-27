@@ -1,6 +1,6 @@
 """Core rebate logic: deadlines, status, and payout tracking."""
 
-from dataclasses import dataclass, field, asdict
+from dataclasses import dataclass, asdict
 from datetime import date
 import json
 from pathlib import Path

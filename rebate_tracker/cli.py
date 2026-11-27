@@ -45,7 +45,7 @@ def list():
             status_str = f"submitted {ds}d ago" if ds is not None else "submitted"
         elif r.status == "paid":
             status_str = f"paid on {r.payout_date}"
-        print(f"ID {r.id}: {r.product} — ${r.rebate_amount} — {status_str}")
+        click.echo(f"ID {r.id}: {r.product} — ${r.rebate_amount} — {status_str}")
 
 
 @cli.command()
